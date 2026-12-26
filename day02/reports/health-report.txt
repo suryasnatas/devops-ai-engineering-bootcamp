@@ -1,0 +1,45 @@
+==================================
+      SERVER HEALTH REPORT
+==================================
+Hostname: Manas
+Date: Sat Dec 26 19:04:49 CET 2026
+User: devops
+
+===== SYSTEM UPTIME =====
+ 19:04:49 up  5:04,  1 user,  load average: 0.00, 0.00, 0.00
+
+===== CPU INFORMATION =====
+Available CPU cores: 4
+
+===== MEMORY USAGE =====
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       486Mi       7.1Gi       3.5Mi       227Mi       7.2Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+===== DISK USAGE =====
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.8G  954G   1% /
+
+===== TOP CPU PROCESSES =====
+    PID COMMAND         %CPU %MEM
+      1 systemd          0.0  0.1
+    586 polkitd          0.0  0.1
+     49 systemd-journal  0.0  0.2
+     98 systemd-udevd    0.0  0.1
+    359 bash             0.0  0.0
+
+===== TOP MEMORY PROCESSES =====
+    PID COMMAND         %CPU %MEM
+    240 unattended-upgr  0.0  0.3
+    148 networkd-dispat  0.0  0.3
+     49 systemd-journal  0.0  0.2
+      1 systemd          0.0  0.1
+     83 systemd-resolve  0.0  0.1
+
+===== NGINX SERVICE STATUS =====
+STATUS: Nginx is running
+
+===== HTTP HEALTH CHECK =====
+STATUS: HTTP endpoint is healthy
+
+===== REPORT COMPLETED =====
